@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Best Wi-Fi Extenders for 2026 (and When to Skip Them) | Loiter Point</title>
+<meta name="description" content="The best Wi-Fi extenders of 2026, based on published throughput testing, plus the honest case for when an extender is the wrong fix and a mesh system or Ethernet backhaul will serve you better." />
+<link rel="canonical" href="https://loiterpoint.com/articles/best-wifi-extenders.html" />
+<meta name="lp:category" content="networking" />
+<meta property="og:title" content="Best Wi-Fi Extenders for 2026 (and When to Skip Them)" />
+<meta property="og:description" content="The best Wi-Fi extenders of 2026, based on published throughput testing, plus when an extender is the wrong fix and a mesh system or Ethernet backhaul will serve you better." />
+<meta property="og:url" content="https://loiterpoint.com/articles/best-wifi-extenders.html" />
+<meta property="og:type" content="article" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Best Wi-Fi Extenders for 2026 (and When to Skip Them)","description":"The best Wi-Fi extenders of 2026, based on published throughput testing, plus when an extender is the wrong fix and a mesh system or Ethernet backhaul will serve you better.","url":"https://loiterpoint.com/articles/best-wifi-extenders.html","author":{"@type":"Organization","name":"Loiter Point"},"publisher":{"@type":"Organization","name":"Loiter Point"}}</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0c0c0e;
+    --surface:#141418;
+    --surface2:#1c1c22;
+    --accent:#e8ff47;
+    --text:#e2e2e8;
+    --muted:#7a7a8a;
+    --border:#26262e;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px 80px;}
+  nav{border-bottom:1px solid var(--border);margin-bottom:36px;}
+  nav .wrap{padding-top:18px;padding-bottom:18px;display:flex;align-items:center;gap:14px;}
+  nav a{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    color:var(--muted);
+    text-decoration:none;
+    letter-spacing:.04em;
+  }
+  nav a:hover{color:var(--accent);}
+  .brand{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;}
+  h1{
+    font-size:2.35rem;
+    line-height:1.15;
+    letter-spacing:-.02em;
+    margin:0 0 10px;
+    font-weight:700;
+  }
+  h2{
+    font-size:1.5rem;
+    letter-spacing:-.01em;
+    margin:52px 0 14px;
+    border-left:3px solid var(--accent);
+    padding-left:12px;
+  }
+  h3{font-size:1.18rem;margin:26px 0 8px;}
+  p{margin:0 0 16px;}
+  a{color:var(--accent);}
+  .byline{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12.5px;
+    color:var(--muted);
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    margin:0 0 28px;
+  }
+  .tldr{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-top:3px solid var(--accent);
+    border-radius:10px;
+    padding:22px 24px 8px;
+    margin:0 0 36px;
+  }
+  .tldr h2{
+    margin:0 0 12px;
+    border:0;
+    padding:0;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+  .tldr ul{margin:0 0 14px;padding-left:20px;}
+  .tldr li{margin-bottom:9px;}
+  .grabline{
+    border-top:1px solid var(--border);
+    padding-top:14px;
+    margin:0 0 16px;
+    font-size:15.5px;
+    color:var(--muted);
+  }
+  .grabline strong{color:var(--text);}
+  .card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:24px;
+    margin:26px 0;
+  }
+  .cardhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px;}
+  .rank{
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:600;
+    font-size:14px;
+    background:var(--accent);
+    color:#0c0c0e;
+    padding:3px 10px;
+    border-radius:5px;
+  }
+  .role{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .price{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:14.5px;
+    color:var(--accent);
+    margin:2px 0 16px;
+  }
+  .price span{color:var(--muted);font-size:12.5px;}
+  .specs{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1px;
+    background:var(--border);
+    border:1px solid var(--border);
+    border-radius:8px;
+    overflow:hidden;
+    margin:0 0 18px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+  }
+  .specs div{background:var(--surface2);padding:8px 12px;}
+  .specs .k{color:var(--muted);}
+  .tag{
+    display:inline-block;
+    font-size:10.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:#0c0c0e;
+    background:var(--muted);
+    border-radius:3px;
+    padding:1px 5px;
+    margin-left:6px;
+    vertical-align:middle;
+  }
+  .pc{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 18px;}
+  .pc ul{margin:6px 0 0;padding-left:18px;font-size:15.5px;}
+  .pc li{margin-bottom:6px;}
+  .pc h4{
+    margin:0;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .btn{
+    display:inline-block;
+    background:var(--accent);
+    color:#0c0c0e;
+    font-weight:600;
+    font-size:15px;
+    text-decoration:none;
+    padding:11px 20px;
+    border-radius:7px;
+    margin-top:4px;
+  }
+  .btn:hover{filter:brightness(1.08);}
+  .nerd{
+    background:var(--surface2);
+    border:1px solid var(--border);
+    border-left:3px solid var(--accent);
+    border-radius:10px;
+    padding:22px 24px;
+    margin:34px 0;
+  }
+  .nerd h3{
+    margin:0 0 10px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+  .nerd p:last-child{margin-bottom:0;}
+  .tablewrap{overflow-x:auto;margin:20px 0;}
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12.5px;
+    min-width:680px;
+  }
+  th,td{
+    text-align:left;
+    padding:10px 12px;
+    border-bottom:1px solid var(--border);
+    vertical-align:top;
+  }
+  th{color:var(--accent);font-weight:600;letter-spacing:.05em;text-transform:uppercase;font-size:11.5px;}
+  tbody tr:nth-child(odd){background:var(--surface);}
+  footer{
+    border-top:1px solid var(--border);
+    margin-top:60px;
+    padding-top:24px;
+    color:var(--muted);
+    font-size:14px;
+  }
+  footer p{margin:0 0 12px;}
+  .copyright{font-family:'IBM Plex Mono',monospace;font-size:12.5px;}
+  @media(max-width:640px){
+    h1{font-size:1.85rem;}
+    .pc,.specs{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="../index.html">&larr; Loiter Point</a>
+    <span class="brand">Networking</span>
+  </div>
+</nav>
+
+<div class="wrap">
+
+<h1>Best Wi-Fi Extenders for 2026</h1>
+<p class="byline">Updated December 2026 &middot; Loiter Point Networking Desk</p>
+
+<div class="tldr">
+  <h2>The Short Version</h2>
+  <ul>
+    <li><strong>Best overall:</strong> the <a href="https://www.amazon.com/s?k=TP-Link+RE655BE+WiFi+7+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">TP-Link RE655BE</a> — the fastest extender Tom's Guide has tested, and the first one they tested with Wi-Fi 7. Large, and it can block the outlet next to it.</li>
+    <li><strong>Best value:</strong> the <a href="https://www.amazon.com/s?k=Asus+RP-AX58+WiFi+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Asus RP-AX58</a> — Wi-Fi 6, Gigabit Ethernet, mesh-compatible, and the longest measured range in Tom's Guide's test group.</li>
+    <li><strong>Best for reliability:</strong> the <a href="https://www.amazon.com/s?k=Netgear+EAX17+WiFi+6+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Netgear EAX17</a> — steady mid-range speeds and seamless roaming when it shares your router's network name. Netgear's support window on it is short: 90 days.</li>
+    <li><strong>Best for setup:</strong> the <a href="https://www.amazon.com/s?k=TP-Link+RE705X+WiFi+6+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">TP-Link RE705X</a> — up and running in about six minutes, and it out-ran every other plug-in extender Tom's Guide tested at 40 feet from the router.</li>
+  </ul>
+  <p class="grabline"><strong>Grab your pick:</strong>
+    <a href="https://www.amazon.com/s?k=TP-Link+RE655BE+WiFi+7+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">TP-Link RE655BE &mdash; seen around $200</a> &middot;
+    <a href="https://www.amazon.com/s?k=Asus+RP-AX58+WiFi+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Asus RP-AX58 &mdash; seen around $65&ndash;$80</a> &middot;
+    <a href="https://www.amazon.com/s?k=Netgear+EAX17+WiFi+6+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Netgear EAX17 &mdash; seen around $92&ndash;$129</a> &middot;
+    <a href="https://www.amazon.com/s?k=TP-Link+RE705X+WiFi+6+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">TP-Link RE705X &mdash; seen around $79&ndash;$130</a>.
+    These are search links, not a single fixed listing &mdash; extender pricing moves constantly and the exact SKU in stock varies, so confirm the model number on the listing before you buy.
+  </p>
+</div>
+
+<p>A Wi-Fi extender is the cheapest fix for one weak room, and a genuinely bad fix for a lot of the situations people reach for it in. Before you buy one, it's worth being honest about what the category can and can't do &mdash; so this guide leads with the tested picks, then spends real space on when you should buy a mesh system or run Ethernet instead.</p>
+
+<h2>How We Evaluate Wi-Fi Extenders</h2>
+
+<p>Loiter Point does not run a lab, and we are not going to pretend otherwise. The throughput and range numbers below are not ours &mdash; they come from Tom's Guide's testing, which uses Ixia IxChariot throughput measurements at fixed distances from the router plus real-home use, and we attribute every figure to them rather than presenting it as something we measured ourselves. Where a spec is a manufacturer rating rather than a tested result, we label it that way.</p>
+
+<p>We weight four things for an extender specifically: measured throughput at a realistic distance (not the theoretical link-rate on the box), whether the band-splitting that extenders rely on costs you real speed, how painful setup and roaming are day to day, and price relative to what a basic mesh node now costs &mdash; because that comparison is the whole decision for a lot of buyers.</p>
+
+<h2>The Four Picks</h2>
+
+<div class="card">
+  <div class="cardhead"><span class="rank">#1</span><span class="role">Best Overall &middot; Fastest Tested</span></div>
+  <h3>TP-Link RE655BE</h3>
+  <p class="price">Tom's Guide's review price was just over $200; a deals listing on their site showed $199.99 against a $299.99 list <span>(street price, moves constantly)</span></p>
+  <div class="specs">
+    <div class="k">Wi-Fi generation</div><div>Wi-Fi 7 (BE11000) &mdash; the first extender Tom's Guide has tested with it</div>
+    <div class="k">Download at 15 ft <span class="tag">tested, Tom's Guide</span></div><div>719.5 Mbps</div>
+    <div class="k">Download at 40 ft <span class="tag">tested, Tom's Guide</span></div><div>376.7 Mbps</div>
+    <div class="k">Wired backhaul</div><div>2.5 Gbps Ethernet port</div>
+    <div class="k">Size</div><div>6.3 &times; 4.2 &times; 1.5 in &mdash; large for a plug-in unit</div>
+  </div>
+  <div class="pc">
+    <div><h4>Pros</h4><ul>
+      <li>Fastest extender in Tom's Guide's test group, by a real margin</li>
+      <li>First extender they've tested running Wi-Fi 7</li>
+      <li>2.5 Gbps Ethernet port gives you a wired option out of the extender itself</li>
+    </ul></div>
+    <div><h4>Cons</h4><ul>
+      <li>Large enough to block an adjacent outlet</li>
+      <li>Wi-Fi 7 only pays off with Wi-Fi 7 client devices, which are still uncommon</li>
+      <li>Priced like a basic mesh node &mdash; see the nerd box below before you buy on speed alone</li>
+    </ul></div>
+  </div>
+  <p>This is the extender to buy if raw throughput is the point: Tom's Guide measured it well ahead of everything else in their group at both 15 and 40 feet. The 2.5 Gbps Ethernet port is a genuinely useful extra &mdash; it means you can run a wired device or even a second access point from wherever this unit sits, rather than relying on Wi-Fi for everything downstream.</p>
+  <p>The honest caveat: at around $200 it costs about what an entry mesh node does, and a mesh system with a dedicated backhaul band doesn't have the fundamental single-radio problem extenders have (more on that below). Buy this one if you specifically want to stay on your existing router rather than replace it.</p>
+  <p><a class="btn" href="https://www.amazon.com/s?k=TP-Link+RE655BE+WiFi+7+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Search it on Amazon</a></p>
+</div>
+
+<div class="card">
+  <div class="cardhead"><span class="rank">#2</span><span class="role">Best Value</span></div>
+  <h3>Asus RP-AX58</h3>
+  <p class="price">Tom's Guide's review price was just under $80, and the reviewer saw it on sale for $65 <span>(street price, moves constantly)</span></p>
+  <div class="specs">
+    <div class="k">Wi-Fi generation</div><div>Wi-Fi 6 (AX3000), no 6 GHz band</div>
+    <div class="k">Download at 10 ft <span class="tag">tested, Tom's Guide</span></div><div>490.2 Mbps</div>
+    <div class="k">Download at 40 ft <span class="tag">tested, Tom's Guide</span></div><div>201.1 Mbps</div>
+    <div class="k">Longest range <span class="tag">tested, Tom's Guide</span></div><div>115 ft &mdash; the longest in their test group</div>
+    <div class="k">Wired &amp; extras</div><div>Gigabit Ethernet port, AiProtection Pro security, mesh-compatible with compatible Asus routers</div>
+  </div>
+  <div class="pc">
+    <div><h4>Pros</h4><ul>
+      <li>Longest tested range in Tom's Guide's group, at a budget price</li>
+      <li>Gigabit Ethernet port and Asus's AiProtection Pro included</li>
+      <li>Can join an Asus mesh system later instead of running standalone</li>
+    </ul></div>
+    <div><h4>Cons</h4><ul>
+      <li>No 6 GHz band</li>
+      <li>Throughput drops hard by 40 ft, which is the normal extender trade-off, not a flaw specific to this unit</li>
+    </ul></div>
+  </div>
+  <p>If the room you're fixing is genuinely far from the router, this is the pick: Tom's Guide measured the longest working range of anything in their group, and it undercuts the Wi-Fi 7 option by well over $100. The Gigabit port and AiProtection Pro are generous inclusions at this price.</p>
+  <p>The 40-foot throughput number is a reminder of what an extender is: a repeater, not a speed multiplier. If the room you're extending into is used for anything more demanding than browsing and video calls, measure the actual distance first.</p>
+  <p><a class="btn" href="https://www.amazon.com/s?k=Asus+RP-AX58+WiFi+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Search it on Amazon</a></p>
+</div>
+
+<div class="card">
+  <div class="cardhead"><span class="rank">#3</span><span class="role">Best for Reliability</span></div>
+  <h3>Netgear EAX17</h3>
+  <p class="price">Tom's Guide's review price was $129 <span>(street price, moves constantly)</span></p>
+  <div class="specs">
+    <div class="k">Wi-Fi generation</div><div>Wi-Fi 6 (AX3000)</div>
+    <div class="k">Download at 10 ft <span class="tag">tested, Tom's Guide</span></div><div>383.1 Mbps</div>
+    <div class="k">Download at 40 ft <span class="tag">tested, Tom's Guide</span></div><div>197.9 Mbps</div>
+    <div class="k">Roaming</div><div>Seamless when set to the same network name as the router</div>
+    <div class="k">Manufacturer support window</div><div>90 days &mdash; short, and worth knowing going in</div>
+  </div>
+  <div class="pc">
+    <div><h4>Pros</h4><ul>
+      <li>Tom's Guide calls out steady, dependable mid-range speeds</li>
+      <li>Power-efficient</li>
+      <li>Seamless roaming onto the same SSID as your router, which avoids the manual-switching problem cheaper extenders have</li>
+    </ul></div>
+    <div><h4>Cons</h4><ul>
+      <li>Only a 90-day support policy from Netgear, short next to the hardware's likely lifespan</li>
+      <li>Three-prong plug, which can matter for outlet placement</li>
+      <li>Not the fastest or longest-range option here &mdash; it's the steadiest</li>
+    </ul></div>
+  </div>
+  <p>This is the "set it and don't think about it again" option. Tom's Guide's numbers put it in the middle of the pack on raw speed, but the same-SSID seamless roaming is the feature that actually matters day to day &mdash; your phone hands off between router and extender instead of you manually picking a network.</p>
+  <p>Weigh the short 90-day support window against how long you expect to keep it. A network closet item that's meant to run for years with a three-month support clock is a real, if easy to overlook, downside.</p>
+  <p><a class="btn" href="https://www.amazon.com/s?k=Netgear+EAX17+WiFi+6+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Search it on Amazon</a></p>
+</div>
+
+<div class="card">
+  <div class="cardhead"><span class="rank">#4</span><span class="role">Best for Setup</span></div>
+  <h3>TP-Link RE705X</h3>
+  <p class="price">Tom's Guide's review price was as low as $79 <span>(street price, moves constantly)</span></p>
+  <div class="specs">
+    <div class="k">Wi-Fi generation</div><div>Wi-Fi 6 (AX3000)</div>
+    <div class="k">Download, 40 ft from router + 10 ft to client <span class="tag">tested, Tom's Guide</span></div><div>528 Mbps &mdash; the fastest plug-in extender in their group at that distance</div>
+    <div class="k">Rated range</div><div>~110 ft (manufacturer rating)</div>
+    <div class="k">Setup time <span class="tag">tested, Tom's Guide</span></div><div>Just over 6 minutes</div>
+    <div class="k">Power draw <span class="tag">tested, Tom's Guide</span></div><div>4.8 W &mdash; runs warm; no USB port</div>
+  </div>
+  <div class="pc">
+    <div><h4>Pros</h4><ul>
+      <li>Fastest plug-in extender Tom's Guide tested at a realistic 40-foot distance</li>
+      <li>Six-minute setup in their testing</li>
+      <li>Reasonable price for Wi-Fi 6 performance that beat pricier units in this specific test</li>
+    </ul></div>
+    <div><h4>Cons</h4><ul>
+      <li>Runs warm in use</li>
+      <li>No USB passthrough port</li>
+      <li>No 6 GHz band or Wi-Fi 7</li>
+    </ul></div>
+  </div>
+  <p>If you want the least fuss between opening the box and having a working extended network, this is the pick Tom's Guide's own setup timing favors, and it didn't give up speed to get there &mdash; it was the fastest plug-in unit in their test at the 40-foot mark specifically.</p>
+  <p><a class="btn" href="https://www.amazon.com/s?k=TP-Link+RE705X+WiFi+6+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Search it on Amazon</a></p>
+</div>
+
+<div class="nerd">
+  <h3>Nerd Box: Why an Extender Can Make Your Wi-Fi Worse, Not Better</h3>
+  <p>Engadget's 2026 look at the category lays out the physics plainly: an extender can't create a strong signal out of a weak one. It repeats whatever it receives from your router, including however much that signal has already degraded through walls and distance. A unit reporting a strong link to your phone is not the same thing as a strong link back to the router &mdash; if the extender itself is only getting 40 percent signal from the router, repeating that at full strength to your device still leaves you on a 40-percent connection, just rebroadcast from a closer point.</p>
+  <p>There's also a throughput cost that's easy to miss on a spec sheet. Many budget extenders use the same radio band to both receive the signal from your router and retransmit it to your device, which can cut real throughput by up to half &mdash; the unit physically can't listen and talk on the same channel at once. Dual-band and tri-band designs reduce this, but even TP-Link's own flagship above drops from 719.5 Mbps at 15 feet to 376.7 Mbps at 40 feet in Tom's Guide's testing, on a unit with no single-band penalty at all. That drop is the extender category's basic ceiling, not a defect.</p>
+  <p>Network-name handling matters too. Put an extender on the same SSID as your router and devices should roam automatically, but cheaper hardware frequently does this badly, sticking to a weak extender link instead of switching back. A separate network name avoids that failure mode but means you manually choose which network to join as you move through the house, which most people stop doing within a week.</p>
+  <p><strong>When to buy mesh or run Ethernet instead:</strong> Engadget's guidance is to reach for an extender only for a single room that's relatively close to the router with one specific dead spot. For several weak rooms, a converted garage, or a backyard office, a mesh system is the better architecture &mdash; mesh nodes share one network name and are designed to hand devices between themselves, and a tri-band mesh system reserves a dedicated radio band just for node-to-node backhaul, sidestepping the same-band penalty extenders have. If you can run a physical Ethernet cable to the far point at all, that beats every wireless option here, including mesh backhaul. See our <a href="./best-mesh-wifi-systems.html">mesh Wi-Fi systems guide</a> if that's closer to your actual problem than a single dead room.</p>
+</div>
+
+<h2>All Four Compared</h2>
+<div class="tablewrap">
+<table>
+  <thead>
+    <tr><th>Model</th><th>Wi-Fi gen</th><th>Download @ near / far<span style="text-transform:none">*</span></th><th>Wired port</th><th>Review price</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TP-Link RE655BE</td><td>Wi-Fi 7</td><td>719.5 / 376.7 Mbps (15 / 40 ft)</td><td>2.5 Gbps Ethernet</td><td>~$200</td>
+    </tr>
+    <tr>
+      <td>Asus RP-AX58</td><td>Wi-Fi 6</td><td>490.2 / 201.1 Mbps (10 / 40 ft)</td><td>Gigabit Ethernet</td><td>~$65&ndash;80</td>
+    </tr>
+    <tr>
+      <td>Netgear EAX17</td><td>Wi-Fi 6</td><td>383.1 / 197.9 Mbps (10 / 40 ft)</td><td>&mdash;</td><td>$129</td>
+    </tr>
+    <tr>
+      <td>TP-Link RE705X</td><td>Wi-Fi 6</td><td>528 Mbps (40 ft + 10 ft to client)</td><td>&mdash;</td><td>~$79</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p style="font-size:14px;color:var(--muted);">*Distances are from the router, as tested by Tom's Guide using Ixia IxChariot throughput measurements; the RE705X figure is measured at 40 ft from the router with the client a further 10 ft on. Street prices move constantly with sales and stock &mdash; verify the current price on the listing.</p>
+
+<h2>Also Tested, Lower Tier</h2>
+<p>Tom's Guide's roundup also tested three budget units &mdash; the Linksys RE7350 (around $79), the Netgear EX2800 (around $39), and the Tenda A27 (around $33) &mdash; and rated them lower overall than the four picks above. If your budget is firmly under $40, those exist, but go in expecting the compromises that come with the cheapest tier: single-band designs with the heaviest version of the receive-and-retransmit speed penalty described in the nerd box.</p>
+
+<h2>Bottom Line</h2>
+<p>Buy an extender for exactly one job: patching a single weak room that's reasonably close to a capable router. The <a href="https://www.amazon.com/s?k=TP-Link+RE655BE+WiFi+7+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">TP-Link RE655BE</a> is the fastest option if you want to stay on your current router and are willing to pay mesh-node money for it. The <a href="https://www.amazon.com/s?k=Asus+RP-AX58+WiFi+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Asus RP-AX58</a> is the better buy for most people: cheaper, with the longest tested range in the group. The <a href="https://www.amazon.com/s?k=Netgear+EAX17+WiFi+6+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Netgear EAX17</a> trades top speed for dependable same-network roaming, and the <a href="https://www.amazon.com/s?k=TP-Link+RE705X+WiFi+6+extender&tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">TP-Link RE705X</a> is the fastest way to get a usable extended network running in the first ten minutes.</p>
+<p>If your problem is bigger than one room &mdash; multiple dead zones, a converted outbuilding, or a house where you keep manually reconnecting to a weaker network &mdash; stop here and read our <a href="./best-mesh-wifi-systems.html">mesh Wi-Fi guide</a> instead. An extender is a patch. A mesh system, or a run of Ethernet if you can manage it, is the actual fix, and for a lot of the rooms people buy extenders for, that's the honest answer.</p>
+
+<!-- LP:FOOTER-FALLBACK -->
+<!-- Generated by surface_articles.py from the FOOTER object in nav.js.
+     Do not hand-edit: nav.js replaces this block on load, and
+     check_surfaced.py fails the commit if it drifts. Edit FOOTER. -->
+<style>.lp-ffb{all:unset;display:block;box-sizing:border-box;border-top:1px solid var(--border,#26262e);background:var(--bg,#0c0c0e);color:var(--text,#e2e2e8);padding:2.5rem 2rem 2rem;margin:2rem 0 0;font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.6;text-align:left;}.lp-ffb *{box-sizing:border-box;margin:0;padding:0;}.lp-ffb a{text-decoration:none;color:inherit;}.lp-ffb .lp-ffb-inner{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:auto auto auto;justify-content:space-between;column-gap:3rem;row-gap:2rem;align-items:start;}.lp-ffb .lp-ffb-brand{max-width:360px;}.lp-ffb .lp-ffb-mark{display:flex;align-items:center;gap:0.6rem;font-size:1rem;font-weight:800;color:var(--text,#e2e2e8);letter-spacing:-0.02em;}.lp-ffb .lp-ffb-mark i{width:28px;height:28px;background:var(--accent,#e8ff47);color:#000;border-radius:6px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:0.9rem;}.lp-ffb .lp-ffb-mark b{color:var(--accent,#e8ff47);font-weight:800;}.lp-ffb .lp-ffb-brand p{font-size:0.8rem;color:var(--muted,#7a7a8a);margin-top:0.6rem;line-height:1.6;}.lp-ffb .lp-ffb-col h4{font-size:0.75rem;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted,#7a7a8a);margin-bottom:0.75rem;}.lp-ffb .lp-ffb-col a{display:block;font-size:0.85rem;color:var(--muted,#7a7a8a);margin-bottom:0.45rem;}.lp-ffb .lp-ffb-col a:hover{color:var(--text,#e2e2e8);}.lp-ffb .lp-ffb-bottom{max-width:1040px;margin:1.75rem auto 0;padding-top:1.5rem;border-top:1px solid var(--border,#26262e);display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;}.lp-ffb .lp-ffb-bottom p{font-size:0.75rem;color:var(--muted,#7a7a8a);}.lp-ffb .lp-ffb-copy{display:flex;flex-direction:column;gap:0.45rem;}.lp-ffb .lp-ffb-copy a{font-size:0.75rem;color:var(--accent,#e8ff47);width:fit-content;}.lp-ffb .lp-ffb-copy a:hover{text-decoration:underline;}.lp-ffb .lp-ffb-disc{opacity:0.7;max-width:520px;line-height:1.5;font-size:0.72rem;}@media(max-width:760px){.lp-ffb .lp-ffb-inner{grid-template-columns:1fr 1fr;justify-content:normal;column-gap:2rem;row-gap:1.75rem;}.lp-ffb .lp-ffb-brand{grid-column:1 / -1;max-width:none;}}@media(max-width:460px){.lp-ffb .lp-ffb-inner{grid-template-columns:1fr;}}</style>
+<footer class="lp-ffb"><div class="lp-ffb-inner"><div class="lp-ffb-brand"><a class="lp-ffb-mark" href="/"><i>&#8853;</i>Loiter<b>Point</b></a><p>Independent tech coverage based on published testing and owner reports. No sponsored reviews, no brand deals on our scores.</p></div><div class="lp-ffb-col"><h4>Popular Guides</h4><a href="/articles/best-drones-for-beginners.html">Best Drones for Beginners</a><a href="/articles/best-wireless-earbuds-under-100.html">Best Wireless Earbuds Under $100</a><a href="/articles/best-robot-vacuums-2024.html">Best Robot Vacuums</a><a href="/articles/best-smart-bulbs.html">Best Smart Bulbs</a><a href="/articles/best-portable-power-stations.html">Best Portable Power Stations</a></div><div class="lp-ffb-col"><h4>Site</h4><a href="/about.html">About</a><a href="/methodology.html">How We Score</a><a href="/affiliate-disclosure.html">Affiliate Disclosure</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div></div><div class="lp-ffb-bottom"><div class="lp-ffb-copy"><p>© 2026 Loiter Point. All rights reserved.</p><a href="/sitemap.xml">Sitemap (XML)</a></div><p class="lp-ffb-disc">Loiter Point participates in the Amazon Associates program and other affiliate programs. We may earn a commission when you click through and purchase — at no extra cost to you. Affiliate relationships never influence our review scores or editorial decisions.</p></div></footer>
+<!-- /LP:FOOTER-FALLBACK -->
+
+</div>
+<script src="/nav.js" defer></script>
+</body>
+</html>
