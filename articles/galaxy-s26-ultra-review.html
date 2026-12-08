@@ -215,6 +215,9 @@ footer p{margin-bottom:12px}
   padding:16px 18px;
   margin:24px 0;
 }
+.compare { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border,#26262e); }
+.compare .lbl { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted,#7a7a8a); display: block; margin-bottom: 6px; }
+.compare a { display: inline-block; border: 1px solid var(--border,#26262e); border-radius: 5px; padding: 4px 10px; margin: 3px 6px 3px 0; font-size: 0.75rem; text-decoration: none; color: var(--accent,#e8ff47); }
 </style>
 </head>
 <body>
@@ -229,13 +232,14 @@ footer p{margin-bottom:12px}
   <h2>The Short Version</h2>
   <ul>
     <li>The <a href="https://www.amazon.com/dp/B0G4SWDH8P?tag=loiterpoint20-20" rel="sponsored nofollow">Samsung Galaxy S26 Ultra</a> is the most complete Android flagship on sale right now — but it is an <em>iteration</em>, not a reinvention. Same 5,000 mAh battery, same 6.9-inch panel quality, 4 g lighter than the S25 Ultra.</li>
-    <li>Privacy Display is the headline feature and it genuinely works — but GSMArena's lab measured max brightness <strong>halved in every scenario</strong> when it's switched on (708 &rarr; 329 nits manual; 2,800 &rarr; 1,371 nits peak). It also only works in system apps and the lock screen for now.</li>
+    <li>Privacy Display is the headline feature and it does work — but GSMArena's lab measured max brightness <strong>halved in every scenario</strong> when it's switched on (708 &rarr; 329 nits manual; 2,800 &rarr; 1,371 nits peak). It also only works in system apps and the lock screen for now.</li>
     <li>Charging is the real upgrade: 60W over <strong>standard USB-PD</strong>, no proprietary brick required. GSMArena measured 84% in 30 minutes and a full charge in 43 minutes — beating Samsung's own 75%-in-30 claim.</li>
     <li>If you own an S25 Ultra, skip it. If you're two or more generations back, this is the buy — with the caveat that S27 model numbers have already appeared in IMEI databases.</li>
   </ul>
   <p class="grab"><strong>Grab your pick:</strong> Galaxy S26 Ultra, unlocked, 256GB &mdash; street price around $1,039.99 at the time of writing (down from a $1,299 launch MSRP).<br />
   <a class="btn" href="https://www.amazon.com/dp/B0G4SWDH8P?tag=loiterpoint20-20" rel="sponsored nofollow">Check price on Amazon</a>
   <a class="btn alt" href="https://www.amazon.com/s?k=Samsung+Galaxy+S26+Ultra+Unlocked&tag=loiterpoint20-20" rel="sponsored nofollow">Other storage &amp; colors</a></p>
+<div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=Samsung%20Galaxy%20S26%20Ultra%20Unlocked">Best Buy</a><a href="https://www.walmart.com/search?q=Samsung%20Galaxy%20S26%20Ultra%20Unlocked">Walmart</a><a href="https://www.target.com/s?searchTerm=Samsung%20Galaxy%20S26%20Ultra%20Unlocked">Target</a></div>
 </section>
 
 <h2>How We Evaluate</h2>
@@ -257,7 +261,7 @@ Snapdragon 8 Elite Gen 5 (3 nm) &middot; Adreno 840 &middot; 12 GB RAM (256/512 
 Android 16, One UI 8.5, up to 7 major Android upgrades
 </div>
 
-<h2>The Privacy Display: Real, Clever, and Genuinely Expensive</h2>
+<h2>The Privacy Display: Real, Clever, and Expensive</h2>
 <p>This is the feature Samsung built the marketing around, and it is the only truly new thing on the phone. It deserves the most words, because the trade-off is larger than the launch coverage suggested.</p>
 <p>The good news first: it works. Flip it on and the viewing cone narrows sharply, which is exactly what you want on a plane seat, a train, or an open-plan desk. It can be scoped intelligently, too — you can restrict it to notifications, to password and PIN fields only, to specific apps, or trigger it via Routines. That granularity is better thought through than most first-generation Samsung features.</p>
 <p>Now the cost. GSMArena's lab measured the panel in both states, and with Privacy Display enabled maximum brightness is <strong>halved in every single scenario</strong>:</p>
@@ -278,7 +282,7 @@ Android 16, One UI 8.5, up to 7 major Android upgrades
 <span class="tag">Nerd box: how the Narrow/Wide pixel trick works</span>
 <p>This isn't a software dimming filter. Samsung built a hardware layer that splits the panel's subpixels into two populations: a <strong>"Narrow"</strong> group with a tight emission angle, and a <strong>"Wide"</strong> group that throws light broadly, the way a normal AMOLED does.</p>
 <p>In normal use both groups fire and you get a conventional, bright, wide-viewing-angle screen. Switch Privacy Display on and the Wide group is dimmed or disabled outright. The narrow-emission pixels are all that's left, so off-axis viewers see very little — and you, head-on, are now looking at a screen driven by roughly half its light-emitting elements. That is the mechanical reason brightness halves and effective pixel density falls; GSMArena verified the changed subpixel pattern under a digital microscope.</p>
-<p>There is a third setting, "Maximum Privacy Display," which crushes contrast on top of the dimming — blacks lift to grey. GSMArena's judgement is blunt: in standard privacy mode a determined onlooker can still roughly make out the screen at an angle, and only Maximum mode is genuinely private. Maximum mode is also the one that most badly degrades what <em>you</em> see.</p>
+<p>There is a third setting, "Maximum Privacy Display," which crushes contrast on top of the dimming — blacks lift to grey. GSMArena's judgement is blunt: in standard privacy mode a determined onlooker can still roughly make out the screen at an angle, and only Maximum mode is fully private. Maximum mode is also the one that most badly degrades what <em>you</em> see.</p>
 </div>
 
 <p>There's a coverage limit as well: today Privacy Display works only in system apps and on the lock screen. Third-party app support is expected later, but "expected later" is not a feature you can buy. If your threat model is someone reading your Slack or your banking app on a commute, check whether that app is covered before you spend on this phone. Gizmodo's framing — that a more private screen "only goes so far" — is fair.</p>
@@ -289,7 +293,7 @@ Android 16, One UI 8.5, up to 7 major Android upgrades
 <p>GSMArena's benchmark runs: AnTuTu v10 at 2,627,986, GeekBench 6 at 11,566, and 3DMark Wild Life Extreme at 7,744. These are among the highest numbers recorded on an Android phone, and they are also — practically speaking — irrelevant to most buyers. Every flagship in this price bracket is fast enough that the differentiators are battery, cameras and software support, not synthetic scores.</p>
 
 <h2>Battery and Charging: The Charger Is the Story</h2>
-<p>The battery is 5,000 mAh, unchanged from the S25 Ultra. GSMArena's Active Use Score came in at 16:23h, and their verdict is one we'd endorse: better than its predecessor and genuinely solid, but still behind Chinese rivals and Apple. The EU energy label rates the phone Class A with a 55:00h endurance rating and 1,200 charge cycles. If maximum runtime is your priority above all else, our <a href="./best-phones-for-battery-life.html">battery life guide</a> covers phones that go further.</p>
+<p>The battery is 5,000 mAh, unchanged from the S25 Ultra. GSMArena's Active Use Score came in at 16:23h, and their verdict is one we'd endorse: better than its predecessor and solid, but still behind Chinese rivals and Apple. The EU energy label rates the phone Class A with a 55:00h endurance rating and 1,200 charge cycles. If maximum runtime is your priority above all else, our <a href="./best-phones-for-battery-life.html">battery life guide</a> covers phones that go further.</p>
 <p>Charging is where Samsung actually moved. The S26 Ultra takes 60W wired over <strong>standard USB Power Delivery</strong> with a 3A/20V PPS profile — explicitly not a proprietary standard. GSMArena measured 51% in 15 minutes, 84% in 30 minutes, and a full charge in 43 minutes. Note that Samsung itself only claimed 75% in 30 minutes, so the independent lab beat the manufacturer's own number, which is a rare and welcome direction for that error to run. A third-party 67W charger produced similar times. Draw sustained at 51–53W before tapering to around 40W, and never exceeded 3A — so you do not need a 5A cable.</p>
 <p>Two caveats you should price in. Samsung's 60W charger is sold separately <em>and ships without a cable</em>, though the 3A cable in the phone box is sufficient. And wireless charging is 25W Qi 2.2 — but the phone has <strong>no built-in magnets</strong>. To hit that speed you need a magnetic case. Budget for one.</p>
 
@@ -339,7 +343,7 @@ Android 16, One UI 8.5, up to 7 major Android upgrades
 <div class="callout">
 <h3>Skip it if…</h3>
 <p><strong>You own an S25 Ultra.</strong> Same battery capacity, same panel quality with privacy off, 4 g lighter, and speakers that measure slightly quieter. You'd be buying faster charging and a privacy mode that halves your brightness. Keep the phone.</p>
-<p><strong>You bought it for Privacy Display specifically.</strong> Check first that the apps you care about are covered — right now it's system apps and the lock screen only. And accept that the mode most people would call genuinely private, Maximum, is also the one that most degrades the display.</p>
+<p><strong>You bought it for Privacy Display specifically.</strong> Check first that the apps you care about are covered — right now it's system apps and the lock screen only. And accept that the mode most people would call fully private, Maximum, is also the one that most degrades the display.</p>
 <p><strong>Outdoor visibility is your top priority.</strong> The Pixel 10 Pro XL measured nearly twice the manual brightness in the same lab.</p>
 <p><strong>You're price-sensitive.</strong> Even at a discounted street price this is a four-figure phone. Our <a href="./best-phones-under-1000.html">sub-$1,000 picks</a> get you most of the way there for meaningfully less.</p>
 </div>
@@ -348,11 +352,12 @@ Android 16, One UI 8.5, up to 7 major Android upgrades
 <p>Be aware of where we are in the cycle. Galaxy S27 Pro, S27+ and S27 Ultra model numbers surfaced in IMEI databases in June 2026 — that doesn't mean a launch is imminent, but it confirms development is well underway. Separately, Honor is developing its own privacy display, and Samsung has offered the underlying technology to competitors, so this will not stay an exclusive feature for long. If Privacy Display is your main motivation, waiting a cycle may get you a better-implemented version with wider app support. If you need a phone now, the S26 Ultra at its current street price is a sound purchase.</p>
 
 <h2>Bottom Line</h2>
-<p>The Galaxy S26 Ultra is a superb phone and an unremarkable upgrade — both statements are true. GSMArena scored it 4.5 and Digital Trends' reviewer, four months in, said he "can't part with it." That's the experience of living with it: quietly excellent. But the evidence doesn't support the marketing. The one genuinely new feature carries a measured 50% brightness penalty, works in a limited set of apps, and is only fully private in the mode that most damages the viewing experience. The 71% user rating across 1,445 owner opinions on GSMArena hints that buyers have noticed the gap between promise and delivery.</p>
+<p>The Galaxy S26 Ultra is a superb phone and an unremarkable upgrade — both statements are true. GSMArena scored it 4.5 and Digital Trends' reviewer, four months in, said he "can't part with it." That's the experience of living with it: quietly excellent. But the evidence doesn't support the marketing. The one meaningfully new feature carries a measured 50% brightness penalty, works in a limited set of apps, and is only fully private in the mode that most damages the viewing experience. The 71% user rating across 1,445 owner opinions on GSMArena hints that buyers have noticed the gap between promise and delivery.</p>
 <p>Buy it because it's the most complete Android flagship you can own for six or seven years, because the S Pen has no rival, and because 84%-in-30-minutes over standard USB-PD is a real, daily improvement. Don't buy it because of the privacy screen. And if you're holding an S25 Ultra, hold onto it. For alternatives across the whole market, start with our <a href="./best-smartphones.html">overall smartphone guide</a>; to see where the Ultra sits against the S26, the Z-series foldables and the A56, read our <a href="best-samsung-phones.html">best Samsung phones</a> guide.</p>
 
 <p><a class="btn" href="https://www.amazon.com/dp/B0G4SWDH8P?tag=loiterpoint20-20" rel="sponsored nofollow">Check the Galaxy S26 Ultra price on Amazon</a>
 <a class="btn alt" href="https://www.amazon.com/s?k=Samsung+Galaxy+S26+Ultra+Unlocked&tag=loiterpoint20-20" rel="sponsored nofollow">Browse other configurations</a></p>
+<div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=Samsung%20Galaxy%20S26%20Ultra%20Unlocked">Best Buy</a><a href="https://www.walmart.com/search?q=Samsung%20Galaxy%20S26%20Ultra%20Unlocked">Walmart</a><a href="https://www.target.com/s?searchTerm=Samsung%20Galaxy%20S26%20Ultra%20Unlocked">Target</a></div>
 <p class="tablenote">Street pricing at the time of writing, drawn from GSMArena's affiliate listings: $1,039.99 for 256GB/12GB, $1,149.50 for 512GB/12GB, $1,444.99 for 1TB/16GB, against a $1,299 launch MSRP. Amazon ran Prime Day discounts in June 2026. Prices move constantly — always check the current listing.</p>
 
 <!-- LP:FOOTER-FALLBACK -->
@@ -364,6 +369,6 @@ Android 16, One UI 8.5, up to 7 major Android upgrades
 <!-- /LP:FOOTER-FALLBACK -->
 
 </div>
-<script src="../nav.js"></script>
+<script src="/nav.js" defer></script>
 </body>
 </html>
