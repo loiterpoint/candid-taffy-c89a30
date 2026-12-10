@@ -237,6 +237,9 @@
 .lb-ui button{background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:6px;width:40px;height:40px;font-size:18px;cursor:pointer;font-family:'IBM Plex Mono',monospace;}
 .lb-ui button:hover{border-color:var(--accent);color:var(--accent);}
 .lb-hint{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);z-index:1001;letter-spacing:1px;text-align:center;}
+.compare { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border,#26262e); }
+.compare .lbl { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted,#7a7a8a); display: block; margin-bottom: 6px; }
+.compare a { display: inline-block; border: 1px solid var(--border,#26262e); border-radius: 5px; padding: 4px 10px; margin: 3px 6px 3px 0; font-size: 0.75rem; text-decoration: none; color: var(--accent,#e8ff47); }
 </style>
 </head>
 <body>
@@ -289,6 +292,7 @@
     </dl>
     <p>The one honest caveat: like nearly all single-cable hubs in this range, the HDMI tops out at a single 4K@60Hz display. If you need two external monitors, look at the UGREEN below. For a single-monitor desk or a laptop bag, this is the one to beat.</p>
     <a class="buy" href="https://www.amazon.com/dp/B087QZVQJX?tag=loiterpoint20-20" rel="sponsored nofollow">Check price on Amazon &rarr;</a>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=Anker%20555%208-in-1%20USB-C%20Hub">Best Buy</a><a href="https://www.bhphotovideo.com/c/search?q=Anker%20555%208-in-1%20USB-C%20Hub">B&amp;H</a><a href="https://www.walmart.com/search?q=Anker%20555%208-in-1%20USB-C%20Hub">Walmart</a></div>
   </div>
 
   <div class="card">
@@ -307,6 +311,7 @@
     </dl>
     <p>Read the dual-display fine print before you buy: how two monitors behave (mirrored vs. extended, and at what refresh rate) depends heavily on whether your laptop is a Mac or a Windows machine and whether it supports DisplayPort Alt Mode with dual streams. Many Apple Silicon MacBooks will mirror rather than extend across two displays from a hub like this. That's a laptop limitation, not a hub defect — but it catches people out, so confirm your machine's multi-monitor support first.</p>
     <a class="buy" href="https://www.amazon.com/dp/B0BXDQS4BD?tag=loiterpoint20-20" rel="sponsored nofollow">Check price on Amazon &rarr;</a>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=UGREEN%20Revodok%20Pro%20210">Best Buy</a><a href="https://www.bhphotovideo.com/c/search?q=UGREEN%20Revodok%20Pro%20210">B&amp;H</a><a href="https://www.walmart.com/search?q=UGREEN%20Revodok%20Pro%20210">Walmart</a></div>
   </div>
 
   <div class="card">
@@ -325,6 +330,7 @@
     </dl>
     <p>The trade-off is right there in the spec sheet: no wired Ethernet. If you work off Wi-Fi and just need a display and a couple of ports on the road, that omission won't matter. If a hardwired network jack is non-negotiable, spend up to the Anker 555. At this price, it's hard to argue with.</p>
     <a class="buy" href="https://www.amazon.com/dp/B0DXJQT19B?tag=loiterpoint20-20" rel="sponsored nofollow">Check price on Amazon &rarr;</a>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=Anker%207-in-1%20USB-C%20Hub">Best Buy</a><a href="https://www.bhphotovideo.com/c/search?q=Anker%207-in-1%20USB-C%20Hub">B&amp;H</a><a href="https://www.walmart.com/search?q=Anker%207-in-1%20USB-C%20Hub">Walmart</a></div>
   </div>
 
   <div class="card">
@@ -343,12 +349,13 @@
     </dl>
     <p>Two honest caveats. First, the price: at $399 MSRP it costs more than some of the laptops people plug into it, though it regularly sells in the $299–329 range on Amazon. Second, you need a Thunderbolt 4 host to unlock the full 40Gbps and dual-6K capability — plug it into a plain USB-C laptop and you're paying for bandwidth you can't use. If you have a TB4 MacBook or Windows ultrabook and want a single cable to run your entire desk, nothing on this list touches it.</p>
     <a class="buy" href="https://www.amazon.com/dp/B09GK8LBWS?tag=loiterpoint20-20" rel="sponsored nofollow">Check price on Amazon &rarr;</a>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=CalDigit%20TS4">Best Buy</a><a href="https://www.bhphotovideo.com/c/search?q=CalDigit%20TS4">B&amp;H</a><a href="https://www.walmart.com/search?q=CalDigit%20TS4">Walmart</a></div>
   </div>
 
   <div class="nerd">
     <h3>Nerd Box: Alt Mode vs. DisplayLink vs. Thunderbolt — and where your charge goes</h3>
     <p>There are three fundamentally different ways a hub drives a display, and they aren't interchangeable. <em>Native DisplayPort Alt Mode</em> reroutes some of the USB-C port's own high-speed lanes to carry a real DisplayPort/HDMI signal — clean, low-latency, no drivers, but limited by how many lanes your laptop is willing to give up (which is why so many machines do one 4K@60Hz display and no more). <em>DisplayLink</em> instead compresses the video in software and pushes it over plain USB data, which lets a hub add extra monitors your laptop's lanes couldn't natively support — at the cost of some CPU overhead and a driver install. <em>Thunderbolt</em> (the TS4) carries DisplayPort natively inside its 40Gbps pipe, which is how it drives dual 6K where cheaper hubs stall.</p>
-    <p>The other number that surprises people is power. An "85W PD passthrough" hub does not deliver 85W to your laptop. The hub taps some of that budget to run its own controllers, Ethernet PHY, and display chip, and the DC conversion loses a bit more as heat. Independent reviews and owner reports across this class typically show real delivered wattage landing meaningfully below the rated figure — so a hub rated for 85–100W passthrough is the right target if you want a genuinely fast laptop charge while everything else is plugged in. Treat the rated number as a ceiling, not a promise.</p>
+    <p>The other number that surprises people is power. An "85W PD passthrough" hub does not deliver 85W to your laptop. The hub taps some of that budget to run its own controllers, Ethernet PHY, and display chip, and the DC conversion loses a bit more as heat. Independent reviews and owner reports across this class typically show real delivered wattage landing meaningfully below the rated figure — so a hub rated for 85–100W passthrough is the right target if you want a fast laptop charge while everything else is plugged in. Treat the rated number as a ceiling, not a promise.</p>
   </div>
 
   <h2>Compare All Four</h2>
@@ -403,7 +410,7 @@
 
   <h2>Bottom Line</h2>
   <div class="bottomline">
-    <p>For most people, the <a href="https://www.amazon.com/dp/B087QZVQJX?tag=loiterpoint20-20" rel="sponsored nofollow">Anker 555</a> is the right buy: it does the four things a hub needs to do — real 4K@60Hz, fast charging passthrough, wired networking, and 10Gbps data — without overpaying. Step up to the <a href="https://www.amazon.com/dp/B0BXDQS4BD?tag=loiterpoint20-20" rel="sponsored nofollow">UGREEN Revodok Pro 210</a> only if you genuinely need two external displays and have confirmed your laptop can drive them. Travel light or on a tight budget? The <a href="https://www.amazon.com/dp/B0DXJQT19B?tag=loiterpoint20-20" rel="sponsored nofollow">Anker 7-in-1</a> covers the basics for around $26. And if you're building a permanent Thunderbolt 4 desk and want one cable to rule it, the <a href="https://www.amazon.com/dp/B09GK8LBWS?tag=loiterpoint20-20" rel="sponsored nofollow">CalDigit TS4</a> is the endgame — just make sure your laptop can actually use it.</p>
+    <p>For most people, the <a href="https://www.amazon.com/dp/B087QZVQJX?tag=loiterpoint20-20" rel="sponsored nofollow">Anker 555</a> is the right buy: it does the four things a hub needs to do — real 4K@60Hz, fast charging passthrough, wired networking, and 10Gbps data — without overpaying. Step up to the <a href="https://www.amazon.com/dp/B0BXDQS4BD?tag=loiterpoint20-20" rel="sponsored nofollow">UGREEN Revodok Pro 210</a> only if you need two external displays and have confirmed your laptop can drive them. Travel light or on a tight budget? The <a href="https://www.amazon.com/dp/B0DXJQT19B?tag=loiterpoint20-20" rel="sponsored nofollow">Anker 7-in-1</a> covers the basics for around $26. And if you're building a permanent Thunderbolt 4 desk and want one cable to rule it, the <a href="https://www.amazon.com/dp/B09GK8LBWS?tag=loiterpoint20-20" rel="sponsored nofollow">CalDigit TS4</a> is the endgame — just make sure your laptop can actually use it.</p>
   </div>
 
   <!-- LP:FOOTER-FALLBACK -->
