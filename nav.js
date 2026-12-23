@@ -13,7 +13,7 @@
   // Edit this array to change the nav sitewide.
   var TOPNAV = [
     { label: "Home", href: "/" },
-    { label: "Deals", href: "/deals.html" },
+    { label: "Buying Notes", href: "/deals.html" },
     { label: "Buyer Guides", href: "/guides/" },
     { label: "Categories", href: "/site-map.html" }
   ];
@@ -40,7 +40,7 @@
       { label: "Terms of Service", href: "/terms.html" }
     ],
     copyright: "© 2026 Loiter Point. All rights reserved.",
-    disclosure: "Loiter Point participates in the Amazon Associates program and other affiliate programs. We may earn a commission when you click through and purchase — at no extra cost to you. Affiliate relationships never influence our review scores or editorial decisions."
+    disclosure: "As an Amazon Associate I earn from qualifying purchases. Loiter Point participates in the Amazon Associates program and other affiliate programs. We may earn a commission when you click through and purchase — at no extra cost to you. Affiliate relationships never influence our review scores or editorial decisions."
   };
 
   // Buyer guides — SINGLE SOURCE OF TRUTH. nav.js renders these into the site
@@ -55,21 +55,21 @@
   //                     every run, so they cannot go stale. Don't hand-edit them;
   //                     a guide with no $ figures in its .price tags gets "".
   var GUIDES = [
-    { href: "/guides/best-content-creator-gear.html", label: "The Best Content Creator & Streaming Gear (2026)", icon: "🎥", picks: 4, price: "$99–$379", blurb: "Camera, mic and monitoring picks for a full streaming rig." },
-    { href: "/guides/best-dorm-room-tech.html", label: "The Best Dorm Room Tech for 2026", icon: "🎓", picks: 7, price: "$33–$100", blurb: "Earbuds, power, streaming and lighting that fit a dorm budget." },
-    { href: "/guides/best-drones.html", label: "The Best Drones for 2026", icon: "🚁", picks: 6, price: "$199–$1,099", blurb: "Beginner to pro, plus the FAA Remote ID rules before you fly." },
-    { href: "/guides/best-headphones-and-earbuds.html", label: "The Best Headphones & Earbuds (2026)", icon: "🎧", picks: 4, price: "$100–$450", blurb: "Flagship noise cancelling down to honest sub-$100 earbuds." },
+    { href: "/guides/best-content-creator-gear.html", label: "The Best Content Creator & Streaming Gear (2026)", icon: "🎥", picks: 4, price: "", blurb: "Camera, mic and monitoring picks for a full streaming rig." },
+    { href: "/guides/best-dorm-room-tech.html", label: "The Best Dorm Room Tech for 2026", icon: "🎓", picks: 7, price: "", blurb: "Earbuds, power, streaming and lighting that fit a dorm budget." },
+    { href: "/guides/best-drones.html", label: "The Best Drones for 2026", icon: "🚁", picks: 6, price: "", blurb: "Beginner to pro, plus the FAA Remote ID rules before you fly." },
+    { href: "/guides/best-headphones-and-earbuds.html", label: "The Best Headphones & Earbuds (2026)", icon: "🎧", picks: 4, price: "", blurb: "Flagship noise cancelling down to honest sub-$100 earbuds." },
     { href: "/guides/best-home-cleaning-tech.html", label: "The Best Home Cleaning Tech (2026)", icon: "🧹", picks: 5, price: "", blurb: "Robot vacs, a car vacuum and air purifiers that earn their price." },
-    { href: "/guides/best-home-climate-tech.html", label: "The Best Home Climate Tech (2026)", icon: "🌡️", picks: 4, price: "$180–$500", blurb: "Portable AC, dehumidifier, purifier and thermostat picks." },
-    { href: "/guides/best-home-entertainment-tech.html", label: "The Best Home Entertainment Tech (2026)", icon: "📺", picks: 4, price: "$79–$1,999", blurb: "A streaming device, soundbar, speaker and headphones that fit together." },
-    { href: "/guides/best-home-networking-gear.html", label: "The Best Home Networking Gear (2026)", icon: "📶", picks: 4, price: "$150–$700", blurb: "Routers and mesh systems, plus what depends on getting them right." },
-    { href: "/guides/best-home-office-gear.html", label: "The Best Home Office Tech (2026)", icon: "🖥️", picks: 6, price: "$33–$695", blurb: "Desk, keyboard, audio and power for a room you work in daily." },
-    { href: "/guides/best-home-security-tech.html", label: "The Best Home Security Tech (2026)", icon: "🔒", picks: 4, price: "$50–$400", blurb: "Doorbell, cameras and lighting, built around subscription-free local storage." },
-    { href: "/guides/best-kitchen-tech.html", label: "The Best Kitchen Tech (2026)", icon: "🍳", picks: 2, price: "$130–$150", blurb: "The air fryer and sous vide worth countertop space." },
-    { href: "/guides/best-pc-gaming-gear.html", label: "The Best PC Gaming Gear (2026)", icon: "🎮", picks: 6, price: "$99–$899", blurb: "Monitor, headset, mouse, keyboard and storage, chosen for latency." },
-    { href: "/guides/best-smart-home-tech.html", label: "The Best Smart Home Tech (2026)", icon: "💡", picks: 6, price: "$50–$999", blurb: "Bulbs, hub, network and vacuum — a starter kit that works together." },
-    { href: "/guides/best-tech-under-100.html", label: "The Best Tech Under $100 (2026)", icon: "💵", picks: 6, price: "$33–$100", blurb: "Six categories where under $100 buys something genuinely good." },
-    { href: "/guides/best-travel-tech.html", label: "The Best Travel Tech (2026)", icon: "✈️", picks: 6, price: "$33–$249", blurb: "E-reader, tablet, headphones and power that survive a long haul." }
+    { href: "/guides/best-home-climate-tech.html", label: "The Best Home Climate Tech (2026)", icon: "🌡️", picks: 4, price: "", blurb: "Portable AC, dehumidifier, purifier and thermostat picks." },
+    { href: "/guides/best-home-entertainment-tech.html", label: "The Best Home Entertainment Tech (2026)", icon: "📺", picks: 4, price: "", blurb: "A streaming device, soundbar, speaker and headphones that fit together." },
+    { href: "/guides/best-home-networking-gear.html", label: "The Best Home Networking Gear (2026)", icon: "📶", picks: 4, price: "", blurb: "Routers and mesh systems, plus what depends on getting them right." },
+    { href: "/guides/best-home-office-gear.html", label: "The Best Home Office Tech (2026)", icon: "🖥️", picks: 6, price: "", blurb: "Desk, keyboard, audio and power for a room you work in daily." },
+    { href: "/guides/best-home-security-tech.html", label: "The Best Home Security Tech (2026)", icon: "🔒", picks: 4, price: "", blurb: "Doorbell, cameras and lighting, built around subscription-free local storage." },
+    { href: "/guides/best-kitchen-tech.html", label: "The Best Kitchen Tech (2026)", icon: "🍳", picks: 2, price: "", blurb: "The air fryer and sous vide worth countertop space." },
+    { href: "/guides/best-pc-gaming-gear.html", label: "The Best PC Gaming Gear (2026)", icon: "🎮", picks: 6, price: "", blurb: "Monitor, headset, mouse, keyboard and storage, chosen for latency." },
+    { href: "/guides/best-smart-home-tech.html", label: "The Best Smart Home Tech (2026)", icon: "💡", picks: 6, price: "", blurb: "Bulbs, hub, network and vacuum — a starter kit that works together." },
+    { href: "/guides/best-tech-under-100.html", label: "The Best Tech Under $100 (2026)", icon: "💵", picks: 6, price: "", blurb: "Six categories where under $100 buys something genuinely good." },
+    { href: "/guides/best-travel-tech.html", label: "The Best Travel Tech (2026)", icon: "✈️", picks: 6, price: "", blurb: "E-reader, tablet, headphones and power that survive a long haul." }
   ];
 
   var css = [

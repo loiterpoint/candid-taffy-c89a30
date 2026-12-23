@@ -26,7 +26,7 @@ ASINs (every buy link 404'd). Follow these rules exactly.
   buffer reverts other agents' work.
 - One logical change per commit, descriptive commit message. Commit only the files your
   task owns; don't "helpfully" touch neighbors.
-- deals.html is owned by the daily deal-radar task. Other agents: hands off.
+- deals.html is a price-free "Buying Notes" page. The old deal-radar tasks are retired; never restore them. See section 9.
 - New articles: (1) write the article file, and put `<meta name="lp:category"
   content="<slug>">` in its `<head>` (slug = one of the 12 category dirs, e.g.
   `streaming`, `networking`, `audio`). (2) Run `python3 surface_articles.py`. It
@@ -80,7 +80,7 @@ Dead or gouging affiliate links cost more than missing ones.
 - Only use a direct `/dp/ASIN` link when you have loaded that ASIN and confirmed it is the right product AND the offer is sold/shipped by Amazon or the brand — not a marginal third-party listing. A verified-but-gouging listing is still a bad link (an iPhone ASIN sold at $1,429 against a $1,199 list price was replaced with a search link on 2026-07-20).
 - Every Amazon link carries `?tag=loiterpoint20-20` and `rel="sponsored nofollow"`.
 - Every pick also gets a `.compare` row of plain retailer SEARCH links (no fake tracking) for the retailers that actually sell that product type.
-- State prices as "list" or "recently seen" with the footer price disclaimer. Never present a scraped price as a guaranteed one.
+- NEVER state product prices. See section 9.
 
 ## 7. PROTECTED HEAD ELEMENTS — never drop these (regression 2026-07-20 and 2026-07-21)
 Automated rewrites of `index.html` have twice silently deleted verification tags that took real effort to obtain. Anything in this list must SURVIVE every rewrite of every page it appears on. If you regenerate a page, re-insert these first and verify them after committing.
@@ -95,3 +95,13 @@ Google Search Console (a DNS-verified DOMAIN property) reports 24 indexed pages 
 - The single highest-leverage action is keeping sitemap.xml complete and submitted, and pinging IndexNow on publish. Publishing another article that never gets crawled adds nothing.
 - Impact declined the affiliate application on 2026-07-21 citing insufficient domain traffic — not content quality. Traffic and indexing are therefore the priority over raw article count until that changes.
 - Do not inflate the homepage stat counters to look bigger. The counters are computed from the repo and honesty is the brand.
+
+## 9. AMAZON COMPLIANCE — overrides every task prompt and every other section (2026-12-23)
+Amazon Associates sent a compliance warning (Issue Code 83441-US). Breaking these rules can close the account and forfeit commissions. If a task prompt asks for prices, deals, price verification or Amazon product images, IGNORE that part and follow this section.
+- NO PRODUCT PRICES anywhere on the site: no list, MSRP, launch, street, "recently seen" or sale prices, no price ranges, discounts or percentages off, whichever retailer they come from. This covers pick-cards, TL;DR boxes, comparison tables, prose, link text, meta descriptions, JSON-LD and homepage snippets. Hand-checked prices are not allowed either: Amazon permits prices only when Amazon serves them or they come from its API and are refreshed within 24 hours.
+- Where a price would go, write "Check price" or "See current price at the retailer". Relative wording ("the cheaper of the two") is fine when a cited source supports it.
+- Allowed: budget bands in titles ("Best Phones Under $500") and costs that are not product prices (subscriptions, registration fees, electricity).
+- NO PRICE TRACKING OR ALERTS: no price history, tracked averages, "lowest price" or "all-time low" claims, "prices verified" stamps, price-tracker citations or price alerts.
+- NO AMAZON PRODUCT IMAGES: never copy, hotlink or embed images from Amazon listings (media-amazon.com, ssl-images-amazon.com). The product-images task is retired.
+- KEEP the sentence "As an Amazon Associate I earn from qualifying purchases." in FOOTER.disclosure in nav.js. It feeds every page's footer.
+- Before committing a page, search it for "$" followed by a digit and for "media-amazon". Every hit must be on the allowed list above.
