@@ -155,6 +155,9 @@
 .lb-ui button{background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:6px;width:40px;height:40px;font-size:18px;cursor:pointer;font-family:'IBM Plex Mono',monospace;}
 .lb-ui button:hover{border-color:var(--accent);color:var(--accent);}
 .lb-hint{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);z-index:1001;letter-spacing:1px;text-align:center;}
+div.compare { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border,#26262e); }
+div.compare .lbl { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted,#7a7a8a); display: block; margin-bottom: 6px; }
+div.compare a { display: inline-block; border: 1px solid var(--border,#26262e); border-radius: 5px; padding: 4px 10px; margin: 3px 6px 3px 0; font-size: 0.75rem; text-decoration: none; color: var(--accent,#e8ff47); }
 </style>
 </head>
 <body>
@@ -188,7 +191,7 @@
   <h2>How We Evaluate Fitness Trackers</h2>
   <p>Loiter Point does not run a hardware lab, and we won't pretend to. What we do is read widely and cross-check. For every tracker here we synthesize published independent measurements &mdash; instrumented heart-rate comparisons against chest straps, timed battery runs, and GPS accuracy tests from outlets like TechRadar, Notebookcheck, Android Authority, Tom's Guide, Live Science, Engadget and Wareable &mdash; alongside verified owner reports that describe how these bands behave over weeks and months of real use.</p>
   <p>When a manufacturer prints a rated battery figure, we treat it as the optimistic ceiling and pair it with what reviewers and owners actually see, which is almost always lower once the always-on display and GPS get involved. In the spec grids below, anything a maker claims is labeled <span class="lab">rated</span>; anything drawn from third-party testing or owner reports is labeled <span class="lab">est. real-world</span> or <span class="lab">reported</span>. We never present an estimate as if we measured it ourselves.</p>
-  <p>Where the evidence is thin or the reviews disagree, we say so directly. One product here launched only weeks ago, and the honest answer about its long-term accuracy is that nobody has enough data yet. Prices move constantly, so we quote list prices and the discount ranges deal coverage has documented rather than pretending there's one true number. Our links are affiliate links; that pays for the site and never changes a ranking.</p>
+  <p>Where the evidence is thin or the reviews disagree, we say so directly. One product here launched only weeks ago, and the straight answer about its long-term accuracy is that nobody has enough data yet. Prices move constantly, so we quote list prices and the discount ranges deal coverage has documented rather than pretending there's one true number. Our links are affiliate links; that pays for the site and never changes a ranking.</p>
 
   <!-- PICK 1 -->
   <div class="card"><div class="pick-media" data-full="https://m.media-amazon.com/images/I/61ZtqtvoD2L._AC_SL1500_.jpg"><img src="https://m.media-amazon.com/images/I/61ZtqtvoD2L._AC_SL500_.jpg" alt="Fitbit Charge 6" loading="lazy"><span>Click to zoom</span></div>
@@ -203,10 +206,11 @@
       <div><span class="k">HR accuracy</span><br><span class="v">Within ~&plusmn;3 bpm of chest strap steady-state <span class="lab">reported</span></span></div>
       <div><span class="k">Charge time</span><br><span class="v">~97 min to full <span class="lab">reported</span></span></div>
     </div>
-    <p>The Charge 6 is the tracker we'd hand most people without a second thought, and the 2026 roundups from Consumer Reports, Engadget and Wareable land in the same place. It packs genuinely useful hardware into a band-sized shell: built-in GPS so you can leave your phone home on a run, an ECG app, EDA stress scanning, 40+ exercise modes, and the ability to broadcast your heart rate over Bluetooth to gym equipment. Google's software adds Wallet, Maps turn-by-turn directions and YouTube Music controls on the wrist.</p>
+    <p>The Charge 6 is the tracker we'd hand most people without a second thought, and the 2026 roundups from Consumer Reports, Engadget and Wareable land in the same place. It packs useful hardware into a band-sized shell: built-in GPS so you can leave your phone home on a run, an ECG app, EDA stress scanning, 40+ exercise modes, and the ability to broadcast your heart rate over Bluetooth to gym equipment. Google's software adds Wallet, Maps turn-by-turn directions and YouTube Music controls on the wrist.</p>
     <p>On battery, Fitbit rates it for up to 7 days and independent testers back up a realistic version of that: TechRadar and others consistently report five to seven days with the always-on display off, dropping to about three days once you enable it. One reviewer clocked a full charge at roughly 97 minutes. On accuracy, independent tests put steady-state heart rate within about &plusmn;3 bpm of a chest-strap reference &mdash; solid for a wrist optical sensor.</p>
     <div class="downside"><strong>Downsides:</strong> like most wrist sensors, readings can wander in the first 5&ndash;10 minutes of a run and lag during HIIT, something TechRadar and others flag directly. It ships with 6 months of Fitbit/Google Health Premium, after which some deeper insights sit behind the $9.99/mo subscription &mdash; the core tracking stays free.</div>
     <a class="btn" href="https://www.amazon.com/dp/B0CC62ZG1M?tag=loiterpoint20-20" rel="sponsored nofollow">Check price on Amazon</a>
+    <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=Fitbit%20Charge%206">Best Buy</a><a href="https://www.walmart.com/search?q=Fitbit%20Charge%206">Walmart</a><a href="https://www.target.com/s?searchTerm=Fitbit%20Charge%206">Target</a></div>
   </div>
 
   <!-- PICK 2 -->
@@ -231,7 +235,7 @@
   <!-- NERD BOX -->
   <div class="nerd">
     <h3>Nerd box: why your wrist HR lags during intervals</h3>
-    <p>Every band here except the chest-strap-capable ones measures heart rate optically &mdash; green LEDs shine into your wrist and a photosensor reads how the light scatters as blood pulses through. That works well when your heart rate is steady, which is why the Charge 6 and Amazfit Active 2 both land within a few bpm of a chest strap at cruising effort. The trouble starts during hard intervals and HIIT: sudden spikes, wrist tendon movement, sweat and looser cuff contact all corrupt the optical signal, and the smoothing algorithms that hide noise also make the reading slow to catch a fast climb. That's the mechanism behind the "readings wander in the first 5&ndash;10 minutes and lag during HIIT" caveat you'll see on the Charge 6 and, frankly, on almost any wrist device. A chest strap measures the heart's electrical signal directly, so it doesn't have this problem &mdash; which is why the Amazfit Active 2's support for an external HR sensor is a genuinely useful feature if interval accuracy matters to you.</p>
+    <p>Every band here except the chest-strap-capable ones measures heart rate optically &mdash; green LEDs shine into your wrist and a photosensor reads how the light scatters as blood pulses through. That works well when your heart rate is steady, which is why the Charge 6 and Amazfit Active 2 both land within a few bpm of a chest strap at cruising effort. The trouble starts during hard intervals and HIIT: sudden spikes, wrist tendon movement, sweat and looser cuff contact all corrupt the optical signal, and the smoothing algorithms that hide noise also make the reading slow to catch a fast climb. That's the mechanism behind the "readings wander in the first 5&ndash;10 minutes and lag during HIIT" caveat you'll see on the Charge 6 and, frankly, on almost any wrist device. A chest strap measures the heart's electrical signal directly, so it doesn't have this problem &mdash; which is why the Amazfit Active 2's support for an external HR sensor is a valuable feature if interval accuracy matters to you.</p>
   </div>
 
   <!-- PICK 3 -->
@@ -247,9 +251,10 @@
       <div><span class="k">Health data</span><br><span class="v">Body Battery, respiration, Pulse Ox, stress</span></div>
       <div><span class="k">Subscription</span><br><span class="v">None &mdash; all data free in Garmin Connect</span></div>
     </div>
-    <p>Some people don't want a slab of glass on their wrist &mdash; they want something that disappears under a shirt cuff or sits politely next to a watch or bracelet. The Vivosmart 5 is that band. It's thinner than the Charge 6, uses a touchscreen plus a physical button, and carries Garmin's genuinely deep health metrics: Body Battery energy score, respiration tracking, Pulse Ox, stress and women's health tracking. Crucially, all of it lives in Garmin Connect for free, with no subscription upsell anywhere.</p>
+    <p>Some people don't want a slab of glass on their wrist &mdash; they want something that disappears under a shirt cuff or sits politely next to a watch or bracelet. The Vivosmart 5 is that band. It's thinner than the Charge 6, uses a touchscreen plus a physical button, and carries Garmin's deep health metrics: Body Battery energy score, respiration tracking, Pulse Ox, stress and women's health tracking. Crucially, all of it lives in Garmin Connect for free, with no subscription upsell anywhere.</p>
     <div class="downside"><strong>Downsides:</strong> this is a 2022 device and it shows. There's no built-in GPS (connected GPS via your phone only), and the small monochrome-era OLED looks dated next to the Charge 6's color screen. Buy it for the comfort and Garmin's free data depth, not for the display.</div>
     <a class="btn" href="https://www.amazon.com/dp/B09VY63659?tag=loiterpoint20-20" rel="sponsored nofollow">Check price on Amazon</a>
+    <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=Garmin%20Vivosmart%205">Best Buy</a><a href="https://www.walmart.com/search?q=Garmin%20Vivosmart%205">Walmart</a><a href="https://www.target.com/s?searchTerm=Garmin%20Vivosmart%205">Target</a></div>
   </div>
 
   <!-- PICK 4 -->
@@ -269,6 +274,7 @@
     <p>On accuracy the numbers are strong for a device this cheap: Notebookcheck's instrumented review measured an average heart-rate deviation of 3.77% against a Polar H10 chest strap, with the largest single deviation at 5 bpm. Battery is rated up to 10 days typical, about 5 days under heavy use, and 19 days in saver mode; reviewers report a solid week with a few GPS runs and the always-on display off.</p>
     <div class="downside"><strong>Downsides:</strong> it's a watch, not a slim band, so if the whole appeal of a tracker for you is that it's tiny and discreet, this isn't that. Consider it the option for someone who wants a smartwatch silhouette without smartwatch pricing.</div>
     <a class="btn" href="https://www.amazon.com/s?k=Amazfit+Active+2&amp;tag=loiterpoint20-20" rel="sponsored nofollow">Search on Amazon</a>
+    <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=Amazfit%20Active%202">Best Buy</a><a href="https://www.walmart.com/search?q=Amazfit%20Active%202">Walmart</a><a href="https://www.target.com/s?searchTerm=Amazfit%20Active%202">Target</a></div>
   </div>
 
   <!-- PICK 5 -->
@@ -285,8 +291,9 @@
       <div><span class="k">Subscription</span><br><span class="v">Core features free; full set needs Premium $10/mo or $100/yr</span></div>
     </div>
     <p>The Fitbit Air is the wildcard: a screenless, pebble-style wrist tracker aimed at people who want recovery and sleep insight without a display constantly begging for attention. All your stats live in the new Google Health app on Android and iOS. It tracks 24/7 heart rate, SpO2, sleep stages, HRV and AFib alerts, is rated for up to a week per charge, and ties into Google Health Coach, a Gemini-based AI coaching layer. The press framing has been blunt: a "$99 Whoop killer," because the core health features work without a subscription where Whoop mandates one. The full feature set does still want Google Health Premium at $10/mo or $100/yr.</p>
-    <div class="downside"><strong>Downsides:</strong> it's brand new. Long-term reliability and independent accuracy data are genuinely thin right now, and we won't pretend otherwise &mdash; treat the accuracy claims as unproven until third-party testing catches up. If you want a screen-free recovery band and you're comfortable being an early adopter, it's the most interesting option here.</div>
+    <div class="downside"><strong>Downsides:</strong> it's brand new. Long-term reliability and independent accuracy data are thin right now, and we won't pretend otherwise &mdash; treat the accuracy claims as unproven until third-party testing catches up. If you want a screen-free recovery band and you're comfortable being an early adopter, it's the most interesting option here.</div>
     <a class="btn" href="https://www.amazon.com/s?k=Google+Fitbit+Air+fitness+tracker&amp;tag=loiterpoint20-20" rel="sponsored nofollow">Search on Amazon</a>
+    <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bestbuy.com/site/searchpage.jsp?st=Google%20Fitbit%20Air%20fitness%20tracker">Best Buy</a><a href="https://www.walmart.com/search?q=Google%20Fitbit%20Air%20fitness%20tracker">Walmart</a><a href="https://www.target.com/s?searchTerm=Google%20Fitbit%20Air%20fitness%20tracker">Target</a></div>
   </div>
 
   <div class="internal">
