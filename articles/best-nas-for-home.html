@@ -226,6 +226,9 @@
     h1{font-size:1.85rem;}
     .pc,.specs{grid-template-columns:1fr;}
   }
+div.compare { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border,#26262e); }
+div.compare .lbl { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted,#7a7a8a); display: block; margin-bottom: 6px; }
+div.compare a { display: inline-block; border: 1px solid var(--border,#26262e); border-radius: 5px; padding: 4px 10px; margin: 3px 6px 3px 0; font-size: 0.75rem; text-decoration: none; color: var(--accent,#e8ff47); }
 </style>
 </head>
 <body>
@@ -245,7 +248,7 @@
 <div class="tldr">
   <h2>The Short Version</h2>
   <ul>
-    <li><strong>Best overall / best for Plex:</strong> the <a href="https://www.amazon.com/dp/B0D22JRHZB?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">UGREEN NASync DXP4800 Plus</a> — a 4-bay box with a 5-core Pentium Gold, 8GB DDR5, two M.2 NVMe slots and a 10GbE port, which is genuinely rare at this money.</li>
+    <li><strong>Best overall / best for Plex:</strong> the <a href="https://www.amazon.com/dp/B0D22JRHZB?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">UGREEN NASync DXP4800 Plus</a> — a 4-bay box with a 5-core Pentium Gold, 8GB DDR5, two M.2 NVMe slots and a 10GbE port, which is rare at this money.</li>
     <li><strong>Best software:</strong> the <a href="https://www.amazon.com/dp/B0C8S7SF4B?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Synology DS925+</a>. DSM is still the most polished NAS operating system on the market. Caveat: no HDMI, and the Ryzen V1500B has no iGPU, so no hardware transcoding.</li>
     <li><strong>Best value:</strong> the <a href="https://www.amazon.com/dp/B0D22HBFK1?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">UGREEN NASync DXP2800</a> — N100, 8GB DDR5, 2.5GbE, dual M.2, aluminium chassis.</li>
     <li><strong>Most horsepower per dollar:</strong> the <a href="https://www.amazon.com/dp/B0CPPD51B9?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">TerraMaster F4-424 Pro</a> (8-core i3-N305, 32GB DDR5) — if you can live with the least mature software of the three ecosystems.</li>
@@ -302,8 +305,9 @@
     </ul></div>
   </div>
   <p>This is the box we would point most people at. The hardware sheet reads like something a tier above the price: five cores with integrated graphics, DDR5, dual M.2, and a 10GbE port that competitors reserve for pricier models. For a household running Plex or Jellyfin with a couple of remote streams, the iGPU matters more than raw clock speed, and this has one.</p>
-  <p>The honest counterweight is software. UGREEN's UGOS Pro is newer and less mature than Synology DSM — fewer first-party apps, a shorter track record on security updates, and a smaller community when something breaks at 11pm. If you are comfortable with Docker and don't need hand-holding, that trade is worth taking for the hardware. If you want the appliance to be boring, look at #2.</p>
+  <p>The counterweight is software. UGREEN's UGOS Pro is newer and less mature than Synology DSM — fewer first-party apps, a shorter track record on security updates, and a smaller community when something breaks at 11pm. If you are comfortable with Docker and don't need hand-holding, that trade is worth taking for the hardware. If you want the appliance to be boring, look at #2.</p>
   <p><a class="btn" href="https://www.amazon.com/dp/B0D22JRHZB?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Check price on Amazon</a></p>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bhphotovideo.com/c/search?q=UGREEN%20NASync%20DXP4800%20Plus">B&amp;H</a><a href="https://www.newegg.com/p/pl?d=UGREEN%20NASync%20DXP4800%20Plus">Newegg</a><a href="https://www.walmart.com/search?q=UGREEN%20NASync%20DXP4800%20Plus">Walmart</a></div>
 </div>
 
 <div class="card">
@@ -325,7 +329,7 @@
       <li>DSM is the most polished, best-documented NAS OS you can buy</li>
       <li>ECC memory, expandable to 32GB</li>
       <li>Expandable to nine bays — the longest runway here</li>
-      <li>Synology Photos and Hyper Backup are genuinely good first-party apps</li>
+      <li>Synology Photos and Hyper Backup are strong first-party apps</li>
     </ul></div>
     <div><h4>Cons</h4><ul>
       <li>No iGPU: hardware video transcoding is simply not available</li>
@@ -337,6 +341,7 @@
   <p>Buy the DS925+ for DSM. Snapshot replication, Hyper Backup to a second target, Synology Photos with face and subject recognition, and an update cadence that has been dependable for a decade — that's the product, and the hardware is a delivery mechanism for it. ECC RAM and nine-bay expansion also make this the pick if you expect the library to keep growing.</p>
   <p>Be clear-eyed about the media limitation. The Ryzen V1500B has no integrated GPU, so Plex cannot hardware-transcode on this box. If every client in your house direct-plays your files — which is typical for smart TVs and Apple TV with well-encoded libraries — you will never notice. If you routinely stream to phones on cellular, or you have a mixed bag of formats, pick #1 or #5 instead.</p>
   <p><a class="btn" href="https://www.amazon.com/dp/B0C8S7SF4B?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Check price on Amazon</a></p>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bhphotovideo.com/c/search?q=Synology%20DS925%2B">B&amp;H</a><a href="https://www.newegg.com/p/pl?d=Synology%20DS925%2B">Newegg</a><a href="https://www.walmart.com/search?q=Synology%20DS925%2B">Walmart</a></div>
 </div>
 
 <div class="card">
@@ -369,6 +374,7 @@
   <p>If you want the most competent hardware per dollar and don't need four bays, this is it. The spec list — N100, 8GB of DDR5, 2.5GbE, two NVMe slots, machined aluminium — reads like a pricier box. Android Central singled out the build quality as the best in the two-bay category, which matters more than it sounds for something that sits in a living room and runs continuously.</p>
   <p>The limitation is structural, not a flaw: two bays in a mirror gives you one drive of usable capacity and no room to grow without replacing both disks. If your photo and media library is already past a few terabytes, buy four bays now.</p>
   <p><a class="btn" href="https://www.amazon.com/dp/B0D22HBFK1?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Check price on Amazon</a></p>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bhphotovideo.com/c/search?q=UGREEN%20NASync%20DXP2800">B&amp;H</a><a href="https://www.newegg.com/p/pl?d=UGREEN%20NASync%20DXP2800">Newegg</a><a href="https://www.walmart.com/search?q=UGREEN%20NASync%20DXP2800">Walmart</a></div>
 </div>
 
 <div class="card">
@@ -388,7 +394,7 @@
     <div><h4>Pros</h4><ul>
       <li>Full DSM experience at the lowest entry point in this list</li>
       <li>J4125 does have an iGPU, unlike the pricier DS925+</li>
-      <li>Genuinely turnkey: plug in, run the wizard, Synology Photos is working in twenty minutes</li>
+      <li>Truly turnkey: plug in, run the wizard, Synology Photos is working in twenty minutes</li>
     </ul></div>
     <div><h4>Cons</h4><ul>
       <li>1GbE networking caps transfers around ~110 MB/s — no way around it</li>
@@ -399,6 +405,7 @@
   <p>We are recommending this one on honest terms: it is the oldest and slowest box in this roundup, and it is here because DSM on cheap hardware is still a better daily experience than a fast box with immature software. If your use case is "back up two laptops overnight and get my phone photos out of iCloud," 1GbE is adequate and you will never notice the ceiling.</p>
   <p>You will notice it the first time you dump a 200GB video project over the network. At roughly 110 MB/s theoretical — realistically less once protocol overhead is counted — that is a coffee break, not a moment. If large sequential transfers are part of your week, buy a 2.5GbE box instead, and pair it with a switch that can actually carry it; our <a href="../guides/best-home-networking-gear.html">home networking gear guide</a> covers what to look for.</p>
   <p><a class="btn" href="https://www.amazon.com/dp/B0C6927XPX?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Check price on Amazon</a></p>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bhphotovideo.com/c/search?q=Synology%20DS224%2B">B&amp;H</a><a href="https://www.newegg.com/p/pl?d=Synology%20DS224%2B">Newegg</a><a href="https://www.walmart.com/search?q=Synology%20DS224%2B">Walmart</a></div>
 </div>
 
 <div class="card">
@@ -429,6 +436,7 @@
   <p>Pure compute, this wins and it isn't close. Eight cores and 32GB of DDR5 give you room to run Plex, Immich, a few Docker services and a light VM simultaneously without the box thinking about it. Reviewers have been consistent on the value of the hardware: Neowin's framing of it as the most powerful media-class 4-bay on the market matches XDA's read of it as a lot of NAS for the money.</p>
   <p>The reservation is the platform. TNAS has historically been the least polished of the three software stacks in this article, and TerraMaster has had a rougher security and firmware history than Synology. That is a real risk for a box holding your only copy of the family photos — it is manageable if you keep the NAS off the open internet, patch promptly, and maintain an off-box backup, which you should be doing regardless.</p>
   <p><a class="btn" href="https://www.amazon.com/dp/B0CPPD51B9?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Check price on Amazon</a></p>
+  <div class="compare"><span class="lbl">Compare prices at</span><a href="https://www.bhphotovideo.com/c/search?q=TerraMaster%20F4-424%20Pro">B&amp;H</a><a href="https://www.newegg.com/p/pl?d=TerraMaster%20F4-424%20Pro">Newegg</a><a href="https://www.walmart.com/search?q=TerraMaster%20F4-424%20Pro">Walmart</a></div>
 </div>
 
 <div class="nerd">
@@ -488,6 +496,16 @@
 <p>If you would rather the appliance be boring and dependable, buy the <a href="https://www.amazon.com/dp/B0C8S7SF4B?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Synology DS925+</a> and accept that hardware transcoding is off the table — just go in knowing the 2025 drive-policy history and the M.2 compatibility-list caveat that survived the reversal. On a tighter budget, the <a href="https://www.amazon.com/dp/B0D22HBFK1?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">UGREEN DXP2800</a> is the value play and the <a href="https://www.amazon.com/dp/B0C6927XPX?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">Synology DS224+</a> is the simplest possible on-ramp if you can live with 1GbE. And if you want maximum compute and are comfortable managing a less mature platform yourself, the <a href="https://www.amazon.com/dp/B0CPPD51B9?tag=loiterpoint20-20" rel="sponsored nofollow" target="_blank">TerraMaster F4-424 Pro</a> gives you eight cores and 32GB for the money.</p>
 
 <p>Whichever you pick: budget for the drives, put it behind a UPS, and set up an off-box backup on day one. The hardware choice matters far less than doing those three things.</p>
+
+<h2>Sources &amp; Further Reading</h2>
+<ul style="padding-left:20px">
+<li><a href="https://www.androidcentral.com/accessories/smart-home/ugreen-dxp4800-plus-nas-review" rel="noopener" target="_blank">Android Central — UGREEN NASync DXP4800 Plus review</a></li>
+<li><a href="https://androidcentral.com/accessories/smart-home/ugreen-nasync-dxp2800-review" rel="noopener" target="_blank">Android Central — UGREEN DXP2800 review</a></li>
+<li><a href="https://nascompares.com/2024/01/22/terramaster-f4-424-pro-nas-review/" rel="noopener" target="_blank">NASCompares — TerraMaster F4-424 Pro NAS review</a></li>
+<li><a href="https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update" rel="noopener" target="_blank">Tom's Hardware — Synology walks back its drive compatibility policy with DSM 7.3</a></li>
+<li><a href="https://www.synology.com/en-us/products/DS925+?tab=specs" rel="noopener" target="_blank">Synology — DS925+ specifications</a></li>
+</ul>
+
 
 <!-- LP:FOOTER-FALLBACK -->
 <!-- Generated by surface_articles.py from the FOOTER object in nav.js.
